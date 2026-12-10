@@ -1,6 +1,6 @@
 module github.com/Agoric/agoric-sdk/golang/cosmos/e2etest
 
-go 1.20
+go 1.25
 
 require (
 	github.com/agoric-labs/interchaintest/v6 v6.0.1-agoriclabs
@@ -104,7 +104,7 @@ require (
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/jmhodges/levigo v1.0.0 // indirect
 	github.com/kballard/go-shellquote v0.0.0-20180428030007-95032a82bc51 // indirect
-	github.com/klauspost/compress v1.16.0 // indirect
+	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/klauspost/cpuid/v2 v2.2.3 // indirect
 	github.com/libp2p/go-buffer-pool v0.1.0 // indirect
 	github.com/libp2p/go-libp2p v0.22.0 // indirect
