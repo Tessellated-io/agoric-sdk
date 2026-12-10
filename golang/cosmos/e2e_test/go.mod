@@ -1,6 +1,6 @@
 module github.com/Agoric/agoric-sdk/golang/cosmos/e2etest
 
-go 1.20
+go 1.24.0
 
 require (
 	github.com/agoric-labs/interchaintest/v6 v6.0.1-agoriclabs
@@ -18,7 +18,7 @@ require (
 	cloud.google.com/go/storage v1.30.1 // indirect
 	cosmossdk.io/errors v1.0.0-beta.7 // indirect
 	cosmossdk.io/math v1.4.0 // indirect
-	filippo.io/edwards25519 v1.0.0-rc.1 // indirect
+	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/99designs/go-keychain v0.0.0-20191008050251-8e49817e8af4 // indirect
 	github.com/99designs/keyring v1.2.2 // indirect
 	github.com/BurntSushi/toml v1.3.2 // indirect
